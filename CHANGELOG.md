@@ -22,3 +22,6 @@ All notable changes to this project are documented here.
 
 ### 2026-09-11
 - Routine maintenance checkpoint.
+
+### 2026-12-19
+- Reviewed open items and updated project notes.
